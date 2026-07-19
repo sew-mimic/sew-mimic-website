@@ -19,8 +19,8 @@
         </default>
       </default>
       <default class="wrist">
-        <joint damping="10.0"/>
-        <position kp="500"/>
+        <joint armature="0.03" frictionloss="0.2" damping="6.0"/>
+        <position kp="1400"/>
       </default>
       <default class="torso">
           <position kp="1200"/>
